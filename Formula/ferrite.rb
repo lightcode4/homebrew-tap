@@ -10,11 +10,12 @@ class Ferrite < Formula
   depends_on :macos
 
   def install
-    inner = "Ferrite-#{version}-macos-arm64"
-    bin.install "#{inner}/ferrite"
-    prefix.install "#{inner}/Ferrite.app"
-    prefix.install "#{inner}/README.txt" if File.exist?("#{inner}/README.txt")
-    prefix.install "#{inner}/RELEASE.md" if File.exist?("#{inner}/RELEASE.md")
+    # The archive has one top-level folder, which Homebrew may or may not strip while unpacking.
+    root = Pathname(Dir["*/ferrite", "ferrite"].first).dirname
+    bin.install root/"ferrite"
+    prefix.install root/"Ferrite.app"
+    prefix.install root/"README.txt" if (root/"README.txt").exist?
+    prefix.install root/"RELEASE.md" if (root/"RELEASE.md").exist?
   end
 
   def caveats
