@@ -1,9 +1,9 @@
 class Ferrite < Formula
   desc "Use NTFS volumes read-write on macOS without a kernel extension"
   homepage "https://github.com/lightcode4/ferrite"
-  version "0.1.2"
+  version "0.1.3"
   url "https://github.com/lightcode4/ferrite/releases/download/v#{version}/Ferrite-#{version}-macos-arm64.zip"
-  sha256 "9f90662f968269de8b51b7dc01124d165af9da755da0fe280925597b6676ad2c"
+  sha256 "a6309a565dfbf502cbd129df6b6868ee62c5ad23ade8c49b8325ef16a314648c"
   license "MIT"
 
   depends_on arch: :arm64
