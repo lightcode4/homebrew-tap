@@ -6,7 +6,7 @@ class Ferrite < Formula
   desc "NTFS read-write for macOS without a kernel extension or a privileged daemon"
   homepage "https://github.com/lightcode4/ferrite"
   url "https://github.com/lightcode4/ferrite/archive/refs/tags/v0.1.6.tar.gz"
-  sha256 "08fa7af3f1f24614c51e541b9d7af6998eff0bc7bc5bf9ce0beceb3c1f289683"
+  sha256 "769ac2fcb3684510d41b69cbcc2c36696e963df699cf40b173474c8a0a97b1f8"
   license "MIT"
   head "https://github.com/lightcode4/ferrite.git", branch: "main"
 
